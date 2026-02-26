@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TalkBetter｜Week 3 Seeds & Plants</title>
+  <style>
+    :root{
+      --bg:#f7faf7;
+      --card:#ffffff;
+      --ink:#1f2937;
+      --muted:#6b7280;
+      --brand:#16a34a;
+      --brand2:#0ea5e9;
+      --border:#e5e7eb;
+      --shadow: 0 8px 24px rgba(0,0,0,.06);
+      --radius:18px;
+      --pad:16px;
+      --max: 980px;
+      --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--font);
+      color:var(--ink);
+      background:linear-gradient(180deg,#f3fff4, var(--bg));
+    }
+    header{
+      padding:20px 16px 8px;
+    }
+    .wrap{max-width:var(--max); margin:0 auto;}
+    .hero{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:18px;
+      display:grid;
+      gap:14px;
+    }
+    .titleRow{
+      display:flex; gap:12px; align-items:center; flex-wrap:wrap;
+    }
+    .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 12px;
+      border-radius:999px;
+      background:#ecfdf5;
+      border:1px solid #bbf7d0;
+      font-weight:700;
+      color:#065f46;
+    }
+    h1{font-size:22px; margin:0; line-height:1.2}
+    .sub{color:var(--muted); font-size:14px; margin:0}
+    .topActions{
+      display:flex; gap:10px; flex-wrap:wrap;
+      align-items:center;
+    }
+    button{
+      border:0;
+      border-radius:14px;
+      padding:10px 12px;
+      font-size:15px;
+      font-weight:700;
+      cursor:pointer;
+      background:var(--brand);
+      color:#fff;
+      box-shadow:0 6px 14px rgba(22,163,74,.18);
+      display:inline-flex; align-items:center; gap:8px;
+    }
+    button.secondary{
+      background:#ffffff;
+      color:var(--ink);
+      border:1px solid var(--border);
+      box-shadow:none;
+    }
+    button:active{transform:translateY(1px)}
+    main{padding:8px 16px 26px}
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:14px;
+    }
+    @media (min-width: 900px){
+      .grid{grid-template-columns: 1.2fr .8fr;}
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:var(--pad);
+    }
+    .card h2{
+      margin:0 0 10px;
+      font-size:18px;
+      display:flex; align-items:center; gap:10px;
+    }
+    .tag{
+      font-size:12px;
+      color:var(--muted);
+      border:1px solid var(--border);
+      background:#f9fafb;
+      padding:4px 10px;
+      border-radius:999px;
+      font-weight:700;
+    }
+    .qa{
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:12px;
+      background:#fbfffd;
+      margin:10px 0;
+    }
+    .q{
+      font-weight:900;
+      font-size:16px;
+      margin:0 0 6px;
+    }
+    .q .zh{display:block; font-weight:800; color:#0f172a; margin-top:3px}
+    .a{
+      margin:0;
+      font-size:16px;
+      line-height:1.55;
+    }
+    .a .zh{display:block; color:#111827; margin-top:3px}
+    .miniRow{
+      display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:10px;
+    }
+    .hint{
+      font-size:13px;
+      color:var(--muted);
+      line-height:1.5;
+      margin:0;
+    }
+    .divider{height:1px; background:var(--border); margin:12px 0;}
+    .vocabList{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+      margin-top:8px;
+    }
+    .pill{
+      border:1px solid var(--border);
+      border-radius:14px;
+      padding:10px 12px;
+      background:#fff;
+      display:flex; gap:10px; align-items:center;
+      font-weight:800;
+    }
+    .pill small{
+      font-weight:700;
+      color:var(--muted);
+    }
+    .icon{
+      width:34px; height:34px;
+      border-radius:12px;
+      display:grid; place-items:center;
+      background:#ecfeff;
+      border:1px solid #cffafe;
+      font-size:18px;
+    }
+    .smallBtn{
+      padding:9px 10px;
+      border-radius:12px;
+      font-size:14px;
+      background:var(--brand2);
+      box-shadow:0 6px 14px rgba(14,165,233,.15);
+    }
+    .note{
+      font-size:12px;
+      color:var(--muted);
+      margin:8px 0 0;
+    }
+    .footer{
+      text-align:center;
+      color:var(--muted);
+      font-size:12px;
+      padding:10px 0 24px;
+    }
+    .sr{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden;}
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <div class="hero">
+        <div class="titleRow">
+          <div class="badge">🌱 TalkBetter</div>
+          <h1>Week 3｜Seeds & Plants（種子與植物）</h1>
+        </div>
+
+        <div class="topActions">
+          <button id="btnPlayAll" title="依序播放全部音檔">▶️ 播放全部</button>
+          <button class="secondary" id="btnStopAll" title="停止播放">⏹️ 停止</button>
+          <button class="secondary" id="btnSlow" title="切換慢速/正常">🐢 慢速：關</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="grid">
+
+        <!-- 左：主要內容 -->
+        <section class="card" aria-label="TalkBetter Content">
+
+          <!-- Warm-up -->
+          <h2>🔥 Warm-up Questions｜主題問答 <span class="tag">口說啟動</span></h2>
+          <div class="miniRow">
+            <button class="smallBtn playSection" data-playlist="warmup">▶️ 播放本段</button>
+            <p class="hint">先聽一次 → 跟著念一次 → 再自己說一次</p>
+          </div>
+
+          <div class="qa">
+            <p class="q">
+              Hey little seed, what do you need to help you grow big and strong?
+              <span class="zh">嘿，小種子，你需要什麼才能長得又大又強壯？</span>
+            </p>
+            <p class="a">
+              I need <b>water</b>, <b>air</b>, and <b>warmth</b> to help me grow.
+              <span class="zh">我需要<b>水</b>、<b>空氣</b>和<b>溫暖</b>來幫助我成長。</span>
+            </p>
+          </div>
+
+          <div class="qa">
+            <p class="q">
+              What does the seed need to help it grow?
+              <span class="zh">種子需要什麼才能成長？</span>
+            </p>
+            <p class="a">
+              The seed needs <b>water</b>, <b>air</b>, and <b>warmth</b> to help it grow.
+              <span class="zh">種子需要<b>水</b>、<b>空氣</b>和<b>溫暖</b>才能成長。</span>
+            </p>
+          </div>
+
+          <div class="qa">
+            <p class="q">
+              Hey little plant, what do you need to help you grow big and strong?
+              <span class="zh">嘿，小植物，你需要什麼才能長得又大又強壯？</span>
+            </p>
+            <p class="a">
+              I need <b>water</b>, <b>air</b>, <b>warmth</b>, <b>soil</b>, and <b>sunshine</b> to help me grow.
+              <span class="zh">我需要<b>水</b>、<b>空氣</b>、<b>溫暖</b>、<b>土壤</b>和<b>陽光</b>來幫助我成長。</span>
+            </p>
+          </div>
+
+          <div class="qa">
+            <p class="q">
+              What does a plant need to help it grow?
+              <span class="zh">植物需要什麼才能成長？</span>
+            </p>
+            <p class="a">
+              A plant needs <b>water</b>, <b>air</b>, <b>warmth</b>, <b>soil</b>, and <b>sunshine</b> to help it grow.
+              <span class="zh">植物需要<b>水</b>、<b>空氣</b>、<b>溫暖</b>、<b>土壤</b>和<b>陽光</b>才能成長。</span>
+            </p>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- A -->
+          <h2>🗣️ A｜口說練習 <span class="tag">看圖就能問答</span></h2>
+          <div class="miniRow">
+            <button class="smallBtn playSection" data-playlist="A">▶️ 播放本段</button>
+            <p class="hint">可拿一顆種子或指圖片：This is a seed.</p>
+          </div>
+
+          <div class="qa">
+            <p class="q">What is this?<span class="zh">這是什麼？</span></p>
+            <p class="a">This is a seed.<span class="zh">這是一顆種子。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">What is this?<span class="zh">這是什麼？</span></p>
+            <p class="a">This is a plant.<span class="zh">這是一株植物。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">What is the seed like?<span class="zh">這顆種子是怎樣的？</span></p>
+            <p class="a">The seed is big and brown.<span class="zh">這顆種子又大又咖啡色。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">What is the seed like?<span class="zh">這顆種子是怎樣的？</span></p>
+            <p class="a">The seed is tiny and black.<span class="zh">這顆種子又小又黑。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">What is the size? (big / small / tiny)<span class="zh">大小是什麼？</span></p>
+            <p class="a">It is small.<span class="zh">它是小的。</span></p>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- B -->
+          <h2>🌱 B｜內容字彙 <span class="tag">種子怎麼長大</span></h2>
+          <div class="miniRow">
+            <button class="smallBtn playSection" data-playlist="B">▶️ 播放本段</button>
+            <p class="hint">順序：dig → put seed → water → grow</p>
+          </div>
+
+          <div class="qa">
+            <p class="q">What does a seed need to grow?<span class="zh">種子需要什麼才能成長？</span></p>
+            <p class="a">It needs soil, water, and sun.<span class="zh">它需要土壤、水和太陽。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">Where do we put the seed?<span class="zh">我們把種子放在哪裡？</span></p>
+            <p class="a">We put the seed in the soil.<span class="zh">我們把種子放進土裡。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">What do we do first?<span class="zh">我們先做什麼？</span></p>
+            <p class="a">We dig a hole.<span class="zh">我們先挖一個洞。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">What happens next?<span class="zh">接下來會發生什麼事？</span></p>
+            <p class="a">The seed can grow.<span class="zh">種子可以成長了。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">Is the seed big or tiny?<span class="zh">這顆種子是大的還是小的？</span></p>
+            <p class="a">It is tiny.<span class="zh">它是小的。</span></p>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- C -->
+          <h2>🔤 C｜HFW 高頻字 <span class="tag">any / does / down / get / got</span></h2>
+          <div class="miniRow">
+            <button class="smallBtn playSection" data-playlist="C">▶️ 播放本段</button>
+            <p class="hint">重點：any（任何） / does（第三人稱） / down（往下）</p>
+          </div>
+
+          <div class="qa">
+            <p class="q">Do you have any seeds?<span class="zh">你有任何種子嗎？</span></p>
+            <p class="a">Yes, I do. / No, I don’t.<span class="zh">有。／沒有。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">What does a seed need?<span class="zh">種子需要什麼？</span></p>
+            <p class="a">It needs water.<span class="zh">它需要水。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">Where does the seed go?<span class="zh">種子去哪裡？</span></p>
+            <p class="a">It goes down in the soil.<span class="zh">它往下進到土裡。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">Can you get some water?<span class="zh">你可以拿一些水嗎？</span></p>
+            <p class="a">Yes, I can.<span class="zh">可以。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">Did you water the seed?<span class="zh">你有幫種子澆水嗎？</span></p>
+            <p class="a">Yes, I got water.<span class="zh">有，我拿水了。</span></p>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- D -->
+          <h2>📘 D｜文法 ’s <span class="tag">誰的（所有格）</span></h2>
+          <div class="miniRow">
+            <button class="smallBtn playSection" data-playlist="D">▶️ 播放本段</button>
+            <p class="hint"></p>
+          </div>
+		   <div class="qa">
+             <p class="q"><span class="zh">當我們想說「某個人的東西」，可以用：人名 + ’s + 物品</span></p>
+           
+          </div>			 
+          <div class="qa">
+            <p class="q">Whose hat is this?<span class="zh">這是誰的帽子？</span></p>
+            <p class="q">It’s the boy’s hat.<span class="zh">這是男孩的帽子。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">It’s Amy’s seed.<span class="zh">這是 Amy 的種子。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">It’s the teacher’s plant.<span class="zh">這是老師的植物。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">It’s Dad’s water.<span class="zh">這是爸爸的水。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">It’s the girl’s soil.<span class="zh">這是女孩的土壤。</span></p>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Raz Kids -->
+          <h2>👨‍👩‍👧 Raz Kids <span class="tag">在家口說</span></h2>
+          <div class="miniRow">
+            <button class="smallBtn playSection" data-playlist="raz">▶️ 播放本段</button>
+            <p class="hint">請用「完整句」回答（Yes, I have. / No, I haven’t.)</p>
+          </div>
+
+          <div class="qa">
+            <p class="q">Have you ever planted a seed?<span class="zh">你曾經種過種子嗎？</span></p>
+            <p class="a">Yes, I have. / No, I haven’t.<span class="zh">有。／沒有。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">What does a seed need to grow?<span class="zh">種子需要什麼才能成長？</span></p>
+            <p class="a">Soil, water, and sun.<span class="zh">土壤、水和太陽。</span></p>
+          </div>
+
+          <div class="qa">
+            <p class="q">Describe your seed with 3 adjectives.<span class="zh">用三個形容詞描述你的種子。</span></p>
+            <p class="a">It is tiny, round, and brown.<span class="zh">它很小、圓圓的、咖啡色。</span></p>
+          </div>
+
+        </section>
+
+        <!-- 右：字彙卡 + 圖示 -->
+        <aside class="card" aria-label="Vocabulary">
+          <h2>🧩 Vocabulary｜Plant Parts <span class="tag">圖示字卡</span></h2>
+          <p class="hint">看圖說英文，再說中文。</p>
+
+          <div class="vocabList">
+            <div class="pill">
+              <div class="icon">🌼</div>
+              <div>
+                flower<br><small>花</small>
+              </div>
+            </div>
+            <div class="pill">
+              <div class="icon">🌰</div>
+              <div>
+                seed<br><small>種子</small>
+              </div>
+            </div>
+            <div class="pill">
+              <div class="icon">🌿</div>
+              <div>
+                stem<br><small>莖</small>
+              </div>
+            </div>
+            <div class="pill">
+              <div class="icon">🫚</div>
+              <div>
+                roots<br><small>根</small>
+              </div>
+            </div>
+            <div class="pill" style="grid-column:1 / -1;">
+              <div class="icon">🍃</div>
+              <div>
+                leaf<br><small>葉子</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <h2>🌞 Grow Needs <span class="tag">需要什麼</span></h2>
+          <p class="hint">把句子指著念：</p>
+          <div class="pill"><div class="icon">💧</div><div>water<br><small>水</small></div></div>
+          <div class="pill"><div class="icon">💨</div><div>air<br><small>空氣</small></div></div>
+          <div class="pill"><div class="icon">🔥</div><div>warmth<br><small>溫暖</small></div></div>
+          <div class="pill"><div class="icon">🟤</div><div>soil<br><small>土壤</small></div></div>
+          <div class="pill"><div class="icon">☀️</div><div>sunshine<br><small>陽光</small></div></div>
+
+          <p class="note">想換成自己的 PNG 圖示也可以：把 emoji 換成 &lt;img&gt;。</p>
+        </aside>
+
+      </div>
+
+      <div class="footer">© TalkBetter｜Week 3 Seeds & Plants</div>
+    </div>
+  </main>
+
+  <audio id="player" preload="none"></audio>
+
+  <script>
+    const player = document.getElementById('player');
+    const btnPlayAll = document.getElementById('btnPlayAll');
+    const btnStopAll = document.getElementById('btnStopAll');
+    const btnSlow = document.getElementById('btnSlow');
+
+    let slowMode = false;
+
+    // ✅ 每段 1 個 mp3（總共 6 個）
+    const playlists = {
+      warmup: ["audio/warmup.mp3"],
+      A: ["audio/A.mp3"],
+      B: ["audio/B.mp3"],
+      C: ["audio/C.mp3"],
+      D: ["audio/D.mp3"],
+      raz: ["audio/raz.mp3"]
+    };
+
+    const playAllQueue = [
+      "audio/warmup.mp3",
+      "audio/A.mp3",
+      "audio/B.mp3",
+      "audio/C.mp3",
+      "audio/D.mp3",
+      "audio/raz.mp3"
+    ];
+
+    let queue = [];
+    let queueIndex = 0;
+
+    function setRate(){
+      player.playbackRate = slowMode ? 0.85 : 1.0;
+      btnSlow.textContent = slowMode ? "🐢 慢速：開" : "🐢 慢速：關";
+    }
+    setRate();
+
+    async function playSrc(src){
+      try{
+        player.pause();
+        player.currentTime = 0;
+        player.src = src;
+        setRate();
+        await player.play();
+      }catch(err){
+        alert("找不到音檔或瀏覽器阻擋播放：\n" + src + "\n\n請確認檔名與路徑。");
+        console.error(err);
+      }
+    }
+
+    function playQueue(list){
+      queue = list.slice();
+      queueIndex = 0;
+      if(queue.length === 0) return;
+      playSrc(queue[queueIndex]);
+    }
+
+    player.addEventListener('ended', () => {
+      if(!queue.length) return;
+      queueIndex++;
+      if(queueIndex < queue.length){
+        playSrc(queue[queueIndex]);
+      }else{
+        queue = [];
+        queueIndex = 0;
+      }
+    });
+
+    btnPlayAll.addEventListener('click', () => playQueue(playAllQueue));
+
+    btnStopAll.addEventListener('click', () => {
+      queue = [];
+      queueIndex = 0;
+      player.pause();
+      player.currentTime = 0;
+    });
+
+    btnSlow.addEventListener('click', () => {
+      slowMode = !slowMode;
+      setRate();
+    });
+
+    // 播放本段（只播該段唯一 mp3）
+    document.querySelectorAll('.playSection').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const key = btn.getAttribute('data-playlist');
+        if(playlists[key]) playQueue(playlists[key]);
+      });
+    });
+  </script>
+</body>
+</html>
